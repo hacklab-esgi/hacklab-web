@@ -349,5 +349,15 @@
     "speaker": "Abdelrahim Boukerma, @yanis6314",
     "description": "Session libre, sujet au choix selon les présences!",
     "url": ""
+  },
+  {
+    "type": "training",
+    "title": "Session tooling/ia du 19/12",
+    "start": "2026-12-19T12:00:00.000Z",
+    "duration": 5,
+    "location": "En ligne",
+    "speaker": "@srv_yagoo",
+    "description": "Nouvelle session du samedi",
+    "url": ""
   }
 ]
